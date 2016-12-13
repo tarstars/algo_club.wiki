@@ -8,7 +8,7 @@
   ... informatics.mccme.ru
   ... e-maxx.ru/algo/
 
- == Доклады
+= Доклады
  * Кучи:
  ** sift up, sift down, build_heap (done)
  ** задачи с использованием куч:
