@@ -51,7 +51,7 @@ https://maryrosecook.com/blog/post/the-fibonacci-heap-ruins-my-life[Как фи�
  ** Основные сортировки: виды, особенности, ситуации
 
 * Поиски
-** Бинарный поиск
+** Бинарный поиск http://informatics.mccme.ru/mod/statements/view.php?id=4658[сдать на informatics]
 ** Поиск в строках
 *** регулярные выражения
 *** передатчики, конечные автоматы
